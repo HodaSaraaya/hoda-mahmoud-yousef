@@ -1,0 +1,45 @@
+
+.images{
+    border: 2px solid black;
+    width: 300px;
+    height: 300px;
+    
+    margin-top: 125px;
+    margin-left: 500px;
+}
+
+.images img{
+    width: 100%;
+    height: 100%;
+    
+}
+.not{
+    display: none;
+}
+.btns{
+    margin: auto;
+    margin-top: 10px;
+     margin-left: 500px;
+}
+.btn{
+    font-size: 25px;
+    width: 65px;
+    height: 70px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+#btn2{
+    background-color: red;
+    color: white;
+}
+
+#btn3{
+    background-color: green;
+    color: white;
+}
+
+#btn1,
+#btn4{
+    background-color: rgb(240, 198, 239);
+}
